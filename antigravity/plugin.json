@@ -1,0 +1,11 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "conversation-title-style",
+  "displayName": "花式会话标题",
+  "version": "1.4.0",
+  "description": "用内置分类规则为对话生成图标、中文分类和主题，可整理已有自动标题。",
+  "suggestedPrompts": [
+    "/format-existing-titles 整理已有的自动标题",
+    "/format-all-titles 把现有标题全部改为花式标题"
+  ]
+}

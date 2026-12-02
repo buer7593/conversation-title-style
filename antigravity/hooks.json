@@ -1,0 +1,19 @@
+{
+  "conversation-title-style": {
+    "enabled": true,
+    "SessionStart": [
+      {
+        "type": "command",
+        "command": "node ./scripts/title.mjs start",
+        "timeout": 10
+      }
+    ],
+    "Stop": [
+      {
+        "type": "command",
+        "command": "node ./scripts/title.mjs stop",
+        "timeout": 15
+      }
+    ]
+  }
+}

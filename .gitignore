@@ -1,0 +1,26 @@
+# 依赖、平台文件、临时测试和同步备份
+node_modules/
+*.log
+.DS_Store
+Thumbs.db
+.tmp/
+*.tmp
+
+# 会话运行状态与人工复核
+pending/
+title-migrations/
+状态/
+备份/
+审计/
+reviewed-classifications.json
+*.jsonl
+*.jsonl.zst
+
+# 本机环境变量与凭据文件
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+credentials.json
+auth.json
